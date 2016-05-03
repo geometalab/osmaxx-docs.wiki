@@ -5,7 +5,7 @@ Title candidate(s):
 1. OSMaxx - Downloadable GIS Data Worldwide from OpenStreetMap
 1. OSM Arbitrary Excerpt Export (OSMaxx)
 
-Subtitle: _Conversion of worldwide OpenStreetMap data into a thematic GIS dataset_
+Subtitle: _Conversion of worldwide OpenStreetMap data into a universal GIS dataset_
 
 Images (two images/pictures/screenshots ca. 1000px x 600px or better):
 * Image text 1:  Choosing an excerpt from OSMaxx webapplication. (''Screenshot des Ausschneide-Dialogs mit Hintergrundkarte; produziert das Geometa Lab-Team'')
@@ -13,9 +13,9 @@ Images (two images/pictures/screenshots ca. 1000px x 600px or better):
 
 Text:
 
-The OpenStreetMap (OSM) project is the Wikipedia of maps and it is the largest available vector dataset worldwide. In fact it’s a gold mine of geospatial data waiting to be explored! 
+The OpenStreetMap (OSM) project is the Wikipedia of maps. It's the largest available geospatial vector dataset worldwide. 
 
-The OSM Arbitrary Excerpt Export (OSMaxx) is a web application which makes OSM data accessible for (base) map visualization and analysis in Geographic Information Systems (GIS). Subsets of OpenStreetMap data are extracted, processed and delivered. Typical GIS file formats available for download are GeoPackage, Shapefile and File Geodatabase as well as as format for navigation systems. The processing of OSM data requires big data technologies and a good knowledge about it’s nature.
+The "OSM Arbitrary Excerpt Export" (OSMaxx) is a web application which makes OSM data accessible for map visualization and analysis in Geographic Information Systems (GIS). The user can select a region to be extracted from a database which synchronized every few hours. Then the data is converted into a GIS data scheme and delivered for download in common GIS file formats. This processing requires big data technologies and a good knowledge about the nature of this gold mine of open data.
 
 http://osmaxx.hsr.ch/ ''OSMaxx Logo''
 
