@@ -19,7 +19,7 @@ The "OpenStreetMap arbitrary excerpt export" (OSMaxx) is a web application which
 
 The user can select a region to be extracted from a regularly updated database holding the OSM information from just a few hours ago. Then the data is converted to a GIS data schema and offered for download in common GIS file formats. This processing requires big data technologies and a good knowledge about the nature of this gold mine of open data.
 
-osmaxx.hsr.ch ''OSMaxx Logo''
+https://osmaxx.hsr.ch ''OSMaxx Logo''
 
 Geometa Lab at Institute for Software HSR
 
