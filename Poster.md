@@ -6,7 +6,7 @@ Title candidate(s):
 1. OSM Arbitrary Excerpt Export (OSMaxx)
 1. ???
 
-Subtitle: 
+Subtitle: Conversion of OpenStreetMap data into a thematic GIS dataset
 
 Images (two images/pictures/screenshots ca. 1000px x 600px or better):
 * Image text 1:  Choosing an excerpt from OSMaxx webapplication. (''Screenshot des Ausschneide-Dialogs mit Hintergrundkarte; produziert das Geometa Lab-Team'')
@@ -22,4 +22,4 @@ http://osmaxx.hsr.ch/ ''OSMaxx Logo''
 
 Geometa Lab at Institute for Software HSR
 
-With support from EDA(???) ''EDA Logo''
+The realization of OSMaxx was financially supported by FDFA ''EDA Logo''
