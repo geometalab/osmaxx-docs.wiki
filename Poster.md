@@ -8,7 +8,7 @@ Title candidate(s):
 Subtitle: _Conversion of worldwide OpenStreetMap data into a universal GIS dataset_
 
 Images (two images/pictures/screenshots ca. 1000px x 600px or better):
-* Image text 1:  Choosing an excerpt from OSMaxx webapplication. (''Screenshot des Ausschneide-Dialogs mit Hintergrundkarte; produziert das Geometa Lab-Team'')
+* Image text 1:  Choosing an excerpt from in the frontend of the OSMaxx web app. 
 * Image text 2:  Map of Tacloban (Philippines) produced with data delivered by OSMaxx.
 
 Text:
