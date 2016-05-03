@@ -15,7 +15,7 @@ Text:
 
 The OpenStreetMap (OSM) project is the "Wikipedia of maps". It's the largest available geospatial vector dataset worldwide. 
 
-The "OSM Arbitrary Excerpt Export" (OSMaxx) is a web application which makes OSM data accessible for map visualization and analysis in Geographic Information Systems (GIS). 
+The "OpenStreetMap arbitrary excerpt export" (OSMaxx) is a web application which makes OSM data accessible for map visualization and analysis in Geographic Information Systems (GIS). 
 
 The user can select a region to be extracted from a database which is synchronized every few hours. Then the data is converted into a GIS data scheme and delivered for download in common GIS file formats. This processing requires big data technologies and a good knowledge about the nature of this gold mine of open data.
 
