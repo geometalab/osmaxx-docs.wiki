@@ -10,7 +10,7 @@ Subtitle:
 
 Images (two images/pictures/screenshots ca. 1000px x 600px or better):
 * Image text 1:  Choosing an excerpt from OSMaxx webapplication. (''Screenshot des Ausschneide-Dialogs mit Hintergrundkarte; produziert das Geometa Lab-Team'')
-* Image text 2:  Map of Tacloban(???) (''Screenshot der ArcGIS-Karte. Vom EDA / Ulla???'')
+* Image text 2:  Map of Tacloban(???) produced with data delivered by OSMaxx. (''Screenshot der ArcGIS-Karte. Vom EDA / Ulla???'')
 
 Text:
 
