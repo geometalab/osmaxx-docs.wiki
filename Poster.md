@@ -8,7 +8,7 @@ Title candidate(s):
 Subtitle: _Conversion of worldwide OpenStreetMap data into a universal GIS dataset_
 
 Images (two images/pictures/screenshots ca. 1000px x 600px or better):
-* Image text 1:  Choosing an excerpt from in the frontend of the OSMaxx web app. 
+* Image text 1:  Choosing an excerpt from the frontend of OSMaxx web app. 
 * Image text 2:  Map of Tacloban (Philippines) produced with data delivered by OSMaxx.
 
 Text:
@@ -17,7 +17,7 @@ The OpenStreetMap (OSM) project is the "Wikipedia of maps". It's the largest fre
 
 The "OpenStreetMap arbitrary excerpt export" (OSMaxx) is a web application which makes OSM data accessible for map visualization and analysis in geographic information systems (GIS). 
 
-The user can select a region to be extracted from a regularly updated database holding the OSM information from just a few hours ago. Then the data is converted to a GIS data schema and offered for download in common GIS file formats. This processing requires big data technologies and a good knowledge about the nature of this gold mine of open data.
+The user can select a region to be extracted from an own database holding the OSM information from just a few hours ago. Then the data is converted to a GIS dataset and offered for download in common GIS file formats. This processing requires big data technologies and a good knowledge about the nature of this gold mine of open data.
 
 https://osmaxx.hsr.ch ''OSMaxx Logo''
 
