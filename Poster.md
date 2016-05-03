@@ -1,4 +1,4 @@
-Title: **OSMaxx - Downloadable GIS Data Worldwide from OpenStreetMap**
+Title: **OSMaxx - Downloadable GIS Data from OpenStreetMap**
 
 Title candidate(s):
 
@@ -6,11 +6,11 @@ Title candidate(s):
 1. OSM Arbitrary Excerpt Export (OSMaxx)
 1. ???
 
-Subtitle: Conversion of OpenStreetMap data into a thematic GIS dataset
+Subtitle: _Conversion of worldwide OpenStreetMap data into a thematic GIS dataset_
 
 Images (two images/pictures/screenshots ca. 1000px x 600px or better):
 * Image text 1:  Choosing an excerpt from OSMaxx webapplication. (''Screenshot des Ausschneide-Dialogs mit Hintergrundkarte; produziert das Geometa Lab-Team'')
-* Image text 2:  Map of Tacloban(???) produced with data delivered by OSMaxx. (''Screenshot der ArcGIS-Karte. Vom EDA / Ulla???'')
+* Image text 2:  Map of Tacloban (Philippines) produced with data delivered by OSMaxx.
 
 Text:
 
