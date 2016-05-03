@@ -17,7 +17,7 @@ The OpenStreetMap (OSM) project is the "Wikipedia of maps". It's the largest fre
 
 The "OpenStreetMap arbitrary excerpt export" (OSMaxx) is a web application which makes OSM data accessible for map visualization and analysis in geographic information systems (GIS). 
 
-The user can select a region to be extracted from a regularly updated database holding the OSM information from just a few hours ago. Then the data is converted to a GIS data schema and delivered for download in common GIS file formats. This processing requires big data technologies and a good knowledge about the nature of this gold mine of Open Data.
+The user can select a region to be extracted from a regularly updated database holding the OSM information from just a few hours ago. Then the data is converted to a GIS data schema and delivered for download in common GIS file formats. This processing requires big data technologies and a good knowledge about the nature of this gold mine of open data.
 
 http://osmaxx.hsr.ch/ ''OSMaxx Logo''
 
