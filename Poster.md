@@ -13,7 +13,7 @@ Images (two images/pictures/screenshots ca. 1000px x 600px or better):
 
 Text:
 
-The OpenStreetMap (OSM) project is the "Wikipedia of maps". It's the largest available geospatial vector dataset worldwide. 
+The OpenStreetMap (OSM) project is the "Wikipedia of maps". It's the largest freely available geospatial vector dataset worldwide. 
 
 The "OpenStreetMap arbitrary excerpt export" (OSMaxx) is a web application which makes OSM data accessible for map visualization and analysis in Geographic Information Systems (GIS). 
 
