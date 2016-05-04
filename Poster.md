@@ -16,6 +16,6 @@ The user can select a region to be extracted from an own database holding the OS
 
 https://osmaxx.hsr.ch ''OSMaxx Logo''
 
-Geometa Lab at Institute for Software HSR
+Geometa Lab at Institute for Software
 
-The realization of OSMaxx was financially supported by FDFA ''EDA Logo''
+This project was financially supported by FDFA ''FDFA/EDA Logo''
