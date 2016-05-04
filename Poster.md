@@ -1,10 +1,5 @@
 Title: **OSMaxx - Downloadable GIS Data from OpenStreetMap**
 
-Title candidate(s):
-
-1. OSMaxx - Downloadable GIS Data Worldwide from OpenStreetMap
-1. OSM Arbitrary Excerpt Export (OSMaxx)
-
 Subtitle: _Conversion of worldwide OpenStreetMap data into a universal GIS dataset_
 
 Images (two images/pictures/screenshots ca. 1000px x 600px or better):
